@@ -1,0 +1,12 @@
+2026-12-07 10:00:01 INFO  [main] Server starting up...
+2026-12-07 10:00:05 INFO  [main] Database connection established successfully.
+2026-12-07 10:15:22 INFO  [http-worker-1] GET /api/users 200 OK
+2026-12-07 10:16:45 INFO  [http-worker-2] POST /api/login 200 OK
+2026-12-07 10:20:11 ERROR [http-worker-1] java.sql.SQLException: Connection timeout after 30000ms. Unable to connect to database.
+2026-12-07 10:20:12 WARN  [http-worker-1] Retrying database connection... Attempt 1 of 3.
+2026-12-07 10:20:45 ERROR [http-worker-1] java.sql.SQLException: Connection timeout after 30000ms. Unable to connect to database.
+2026-12-07 10:20:46 WARN  [http-worker-1] Retrying database connection... Attempt 2 of 3.
+2026-12-07 10:21:20 ERROR [http-worker-1] java.sql.SQLException: Connection timeout after 30000ms. Unable to connect to database.
+2026-12-07 10:21:21 FATAL [http-worker-1] Database connection pool exhausted. Crashing service.
+2026-12-07 10:21:22 INFO  [main] System shutting down due to fatal error.
+2026-12-07 10:25:00 INFO  [main] Server starting up...
